@@ -1,0 +1,16 @@
+{
+  "name": "route-217-night-shift",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A rainy mountain pass. Five rogue drones. A first-person game that runs in your browser.",
+  "type": "module",
+  "scripts": {
+    "start": "node dev.mjs",
+    "pack": "node build.mjs --offline",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.180.0"
+  }
+}

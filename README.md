@@ -1,6 +1,6 @@
 # Route 217 · 雨の峠
 
-[**Play in English**](https://art-vish.github.io/route-217/?lang=en) · [**Играть на русском**](https://art-vish.github.io/route-217/?lang=ru)
+[**Play in English**](https://art-vish.github.io/route-217/?lang=en) · [**Играть на русском**](https://art-vish.github.io/route-217/?lang=ru) · [**Download the offline HTML**](https://github.com/art-vish/route-217/releases/download/v1.0.0/Route-217-Play.html)
 
 [![A patrol drone hovers above a rain-soaked mountain road under an amber streetlight.](docs/preview.jpg)](https://art-vish.github.io/route-217/)
 
